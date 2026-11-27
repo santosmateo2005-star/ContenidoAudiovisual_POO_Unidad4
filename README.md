@@ -110,23 +110,8 @@ ContenidoAudiovisual_Unidad4/
 - Tener instalado Eclipse IDE.
 - Incorporar la biblioteca JUnit 5 para ejecutar las pruebas.
 
-## 9. Clonar el proyecto
 
-El repositorio puede obtenerse desde GitHub Desktop:
-
-1. Abrir GitHub Desktop.
-2. Seleccionar File > Clone Repository.
-3. Introducir la dirección del repositorio.
-4. Elegir la ubicación local.
-5. Seleccionar Clone.
-
-También puede utilizarse el comando:
-
-```bash
-git clone URL_DEL_REPOSITORIO
-```
-
-## 10. Ejecución del programa
+## 9. Ejecución del programa
 
 1. Abrir Eclipse IDE.
 2. Importar el proyecto mediante File > Import > Existing Projects into Workspace.
@@ -137,7 +122,7 @@ git clone URL_DEL_REPOSITORIO
 
 El programa mostrará el menú principal en la consola.
 
-## 11. Ejecución de pruebas unitarias
+## 10. Ejecución de pruebas unitarias
 
 1. Abrir la carpeta test.
 2. Hacer clic derecho sobre ella.
@@ -146,7 +131,7 @@ El programa mostrará el menú principal en la consola.
 
 Las pruebas verifican constructores, identificadores, operaciones de las clases y recuperación de información desde los archivos CSV.
 
-## 12. Almacenamiento de información
+## 11. Almacenamiento de información
 
 El sistema utiliza cuatro archivos CSV:
 
