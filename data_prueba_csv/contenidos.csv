@@ -1,0 +1,6 @@
+id,tipo,titulo,duracion,genero,dato1,dato2,dato3,dato4
+0,PELICULA,"La película, edición Ñ",120,Drama,Estudio Andino,,,
+1,SERIE,Serie Á,45,Ficción,,,,
+2,DOCUMENTAL,El océano,50,Ciencia,Investigación marina,,,
+3,PODCAST,Café,35,Cultura,María,Arte,12,Spotify
+4,CURSO_ONLINE,Java,300,Tecnología,Luis,Programación,Intermedio,8
